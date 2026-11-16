@@ -9,6 +9,9 @@ coverImage:
   src: "/images/DownTimeTHM/cert-downtime-section.webp"
   alt: "thumbnail"
 ---
+I participated in It's Downtime organized by TryHackMe and ranked 579th — I found out about this event too late :v
+![rank](/public/images/DownTimeTHM/ranking.png)
+Here are two challenges that I found interesting:
 # Day-O
 ![sumary](/images/Day0/brief.png)
 ## Walkthrough
