@@ -9,8 +9,8 @@ coverImage:
   src: "/images/DownTimeTHM/cert-downtime-section.webp"
   alt: "thumbnail"
 ---
-![sumary](/images/Day0/brief.png)
 # Day-O
+![sumary](/images/Day0/brief.png)
 ## Walkthrough
 I inspected the output of `pslist` and `cmdline` and identified a suspicious process named `ReviewClient.exe`.
 ![pslist](/images/Day0/pslist.png)
@@ -229,6 +229,7 @@ Answer: `7d714a7267e88abc1afd223830cb74d7c840f677ff165fbec9c134595f06faa8`
 Answer: `THM{2b3cc75adab999202e1879af542b2c11}`
 
 # The Waiting Room
+![sumary](/images/DownTimeTHM/brief.png)
 ## 1. Attack Chain Analysis
 ![email](/images/DownTimeTHM/eml.png)
 The email contains attachment `Remittance.one` and in this `Microsoft OneNote`, I found suspicious javascript
