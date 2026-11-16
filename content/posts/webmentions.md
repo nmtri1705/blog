@@ -4,7 +4,7 @@ description: "My first post"
 publishDate: "2026-01-01"
 tags: ["ctf", "personal"]
 section: "posts"
-draft: false
+draft: True
 coverImage:
   src: "/images/will-serfort.jpg"
   alt: ""
