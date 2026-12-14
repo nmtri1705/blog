@@ -51,13 +51,13 @@
 
 /* you could refactor below to use light-dark(), depending on your target audience */
 @theme {
-	--color-global-bg: oklch(98.48% 0 0);
-	--color-global-text: #263c52;
-	--color-muted: #526b82;
-	--color-link: #2276a5;
-	--color-accent: #2276a5;
-	--color-accent-2: #193b57;
-	--color-quote: #2276a5;
+    --color-global-bg: #ffffff;
+    --color-global-text: #171717;
+    --color-muted: #737373;
+    --color-link: #404040;
+    --color-accent: #000000;
+    --color-accent-2: #262626;
+    --color-quote: #525252;
 }
 
 @layer base {
@@ -72,13 +72,13 @@
 
 		&[data-theme="dark"] {
 			color-scheme: dark;
-			--color-global-bg: oklch(23.64% 0.0045 248);
-			--color-global-text: #dcebf5;
-			--color-muted: #a7bdd0;
-			--color-link: #96dcff;
-			--color-accent: #96dcff;
-			--color-accent-2: #edf8ff;
-			--color-quote: #c0eaff;
+			--color-global-bg: #0a0a0a;
+			--color-global-text: #e5e5e5;
+			--color-muted: #a3a3a3;
+			--color-link: #d4d4d4;
+			--color-accent: #ffffff;
+			--color-accent-2: #fafafa;
+			--color-quote: #b3b3b3;
 		}
 
 		--color-mode-transition-duration: 300ms;
