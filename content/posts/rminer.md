@@ -1,6 +1,6 @@
 ---
-title: "Recovering Ransomware-Deleted Files from Sysmon Archives and MFT Resident Data"
-description: "A walkthrough of “The miner that mined the victim” challenge from Hi Cyber Con 2026, tracing the ransomware attack and recovering deleted files."
+title: "HI Cyber Con 2026 CTF: The miner that mined the victim "
+description: "A walkthrough of a forensic challenge from Hi Cyber Con 2026, tracing the ransomware attack and recovering deleted files."
 publishDate: "2026-11-2"
 tags: ["malware", "disk", "ctf", "ransomware"]
 section: "posts"
@@ -23,7 +23,6 @@ Note: The triage may contains live malicious software. Interact with the triage 
 ============================================================
 ```
 `SHA-256: 5ac6011a696266ecaa40b9cb4948a247a6a3ca1ebe465cc60249c170d77d2182`<br>
-Tools used: `FTK Imager`, `Sysmon View`, `Registry Explorer`, `PECmd`, `MFTECmd`, `Timeline Explorer`, `HxD`.
 # Investigation
 At first glance, the `Document` folder contains several encrypted `.vibed` files. Using `MFTECmd` to parse `$MFT` file then we know there were 34 file text was encrypted.
 ![encrypted](/images/hiCTF/count.png)
