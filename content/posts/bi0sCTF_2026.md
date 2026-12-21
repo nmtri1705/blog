@@ -6,7 +6,7 @@ tags: ["ctf", "dfir"]
 section: "posts"
 draft: False
 coverImage:
-  src: "/images/bi0sCTF/logo.png"
+  src: "/images/bi0sCTF/download.png"
   alt: "thumbnail"
 ---
 # Zero Hour
