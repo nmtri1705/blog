@@ -1,6 +1,6 @@
 ---
-title: "bi0sCTF 2026"
-description: "A walkthrough of forensic challenges in bi0s CTF 2026"
+title: "bi0sCTF 2026: Zero Hour"
+description: "A walkthrough of a forensic challenge in bi0s CTF 2026"
 publishDate: "2026-12-06"
 tags: ["ctf", "dfir"]
 section: "posts"
