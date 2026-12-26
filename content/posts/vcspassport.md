@@ -123,7 +123,7 @@ After discovering the `.git` directory, the attacker sent a POST request to `/ap
 203.0.113.42 - - [18/Dec/2026:11:59:39 +0000] "POST /html/common/sysinfo.jsp HTTP/1.1" 200 1 "-" "curl/7.81.0"
 203.0.113.42 - - [18/Dec/2026:11:59:41 +0000] "POST /x.jsp HTTP/1.1" 200 6 "-" "curl/7.81.0"
 ```
-![img](/public/images/vcs/demo.png)
+![img](/images/vcs/demo.png)
 *Img: demo from https://codewhitesec.blogspot.com/2020/03/liferay-portal-json-vulns.html* <br>
 ref CVE: <br>1. https://blog.viettelcybersecurity.com/cac-lo-hong-bao-mat-duoc-khai-thac-nhieu-trong-6-thang-dau-nam-2023-phan-1/ <br> 2. https://codewhitesec.blogspot.com/2020/03/liferay-portal-json-vulns.html
 
@@ -266,7 +266,7 @@ then submit its MITRE ATT&CK technique ID in ANY order, one at a time. <br>
 ### [B1] The attacker left web shell components inside the web application: one as a file on disk with an altered timestamp, and one that runs only inside the web server process with no file on disk.
 `Web Shell T1505.003`
 #### (1/2) Web shell (file on disk): where is it (relative to the web root) and what date was its mtime faked to?
-![img](/public/images/vcs/time.png)
+![img](/images/vcs/time.png)
 Answer: `html/common/sysinfo.jsp | 31-05-2019`
 #### (2/2) Memory shell (in-process only): what name is it registered under, and which header:value plus parameter activate it?
 
@@ -402,7 +402,7 @@ Answer: `/usr/local/lib/libprocesshider.so | /etc/ld.so.preload`
 ### [B6] A directory holding all of the attacker's tools does not appear in `ls /var/lib`, but `busybox ls /var/lib` shows it.
 `Rootkit T1014`
 #### What is the absolute path of that directory?
-![img](/public/images/vcs/tools.png)
+![img](/images/vcs/tools.png)
 Answer: `/var/lib/.systemd`
 ### [B7] The attacker installed a key that allows SSH login as root without a password.
 `SSH Authorized Keys T1098.004`
